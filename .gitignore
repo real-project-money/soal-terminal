@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+error_log.txt
+install_log.txt
+soal_errors.log
