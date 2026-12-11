@@ -1,0 +1,13 @@
+{
+  "title": "EXAMPLE plan (made-up numbers) - replace with your own levels",
+  "bias": "Example only: long above the long line, short below the breakdown, no trades in between.",
+  "stop_pts": 10,
+  "levels": [
+    {"mes": 6100, "note": "Long target 1 (example)", "key": false, "side": "long"},
+    {"mes": 6080, "note": "KEY - LONG LINE (example): 2m close above + hold", "key": true, "side": "long"},
+    {"mes": 6060, "note": "KEY - BIAS PIVOT (example)", "key": true, "side": "both"},
+    {"mes": 6040, "note": "KEY - BREAKDOWN (example): 2m close below", "key": true, "side": "short"},
+    {"mes": 6020, "note": "Short target 1 (example)", "key": false, "side": "short"}
+  ],
+  "rules": ["No trades before 9:45 ET", "Only on a 2-minute candle CLOSE at a level", "Prices in the terminal are delayed: trade from your broker's platform", "Not financial advice"]
+}
